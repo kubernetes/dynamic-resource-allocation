@@ -7,7 +7,7 @@ go 1.27.0
 godebug default=go1.27
 
 require (
-	cel.dev/cel-go v0.33.2
+	cel.dev/cel-go v0.33.4
 	github.com/blang/semver/v4 v4.0.0
 	github.com/go-logr/logr v1.4.4
 	github.com/google/go-cmp v0.7.0
@@ -16,10 +16,10 @@ require (
 	go.etcd.io/etcd/client/pkg/v3 v3.7.3
 	google.golang.org/grpc v1.85.0
 	k8s.io/api v0.0.0-20261118001616-3e7d5d193640
-	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/apiserver v0.0.0-20261117123818-9352c35aab45
+	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
+	k8s.io/apiserver v0.0.0-20261118043714-20a58794dc98
 	k8s.io/client-go v0.0.0-20261118002137-71f6edbff835
-	k8s.io/component-base v0.0.0-20261113210150-fd8dd3143f25
+	k8s.io/component-base v0.0.0-20261205071130-367b67930192
 	k8s.io/component-helpers v0.0.0-20261117083632-b593592ac8c1
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/ktesting v0.0.0-20261113004029-269fd0a2d021
@@ -79,3 +79,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace k8s.io/kms => k8s.io/kms v0.0.0-20261205071829-bdba01b778be
