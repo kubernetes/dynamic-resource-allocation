@@ -16,10 +16,10 @@ require (
 	go.etcd.io/etcd/client/pkg/v3 v3.7.0
 	google.golang.org/grpc v1.82.1
 	k8s.io/api v0.0.0-20260809035241-72a1627b4f73
-	k8s.io/apimachinery v0.0.0-20260809034401-e55f9bad14a1
-	k8s.io/apiserver v0.0.0-20261009192153-2beb045b1eb6
-	k8s.io/client-go v0.0.0-20260809040535-50c6f9bf7431
-	k8s.io/component-base v0.0.0-20260809042612-a6b06eef21a0
+	k8s.io/apimachinery v0.0.0-20261030001002-a1591554c30f
+	k8s.io/apiserver v0.0.0-20261124052048-159b49af2885
+	k8s.io/client-go v0.0.0-20261030002825-489a20ab9725
+	k8s.io/component-base v0.0.0-20261123232258-27b6b76f4963
 	k8s.io/component-helpers v0.0.0-20260809043001-f61c66118ea7
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kubelet v0.0.0-20260809055059-71c07b701e1d
