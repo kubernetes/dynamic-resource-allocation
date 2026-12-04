@@ -15,14 +15,14 @@ require (
 	github.com/stretchr/testify v1.11.1
 	go.etcd.io/etcd/client/pkg/v3 v3.7.0
 	google.golang.org/grpc v1.82.1
-	k8s.io/api v0.0.0-20260809035241-72a1627b4f73
-	k8s.io/apimachinery v0.0.0-20261030001002-a1591554c30f
-	k8s.io/apiserver v0.0.0-20261124052048-159b49af2885
-	k8s.io/client-go v0.0.0-20261030002825-489a20ab9725
-	k8s.io/component-base v0.0.0-20261123232258-27b6b76f4963
-	k8s.io/component-helpers v0.0.0-20260809043001-f61c66118ea7
+	k8s.io/api v0.0.0-20261204175404-9b78ed0962cb
+	k8s.io/apimachinery v0.0.0-20261204174032-5614d8ea46d8
+	k8s.io/apiserver v0.0.0-20261204192426-4d3664a86f5d
+	k8s.io/client-go v0.0.0-20261204182210-4adab2d54937
+	k8s.io/component-base v0.0.0-20261204184732-7f611924bbcd
+	k8s.io/component-helpers v0.0.0-20261204185304-d008a0fb78d0
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/kubelet v0.0.0-20260809055059-71c07b701e1d
+	k8s.io/kubelet v0.0.0-20261204205943-17d9caaf1ffe
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/randfill v1.0.0
 	tags.cncf.io/container-device-interface/specs-go v1.1.0
@@ -72,13 +72,13 @@ require (
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f // indirect
-	golang.org/x/mod v0.37.0 // indirect
-	golang.org/x/net v0.57.0 // indirect
+	golang.org/x/mod v0.41.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/term v0.45.0 // indirect
-	golang.org/x/text v0.40.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/term v0.47.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
