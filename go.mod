@@ -15,15 +15,15 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.etcd.io/etcd/client/pkg/v3 v3.7.3
 	google.golang.org/grpc v1.85.0
-	k8s.io/api v0.0.0-20261118001616-3e7d5d193640
-	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/apiserver v0.0.0-20261118043714-20a58794dc98
-	k8s.io/client-go v0.0.0-20261118002137-71f6edbff835
-	k8s.io/component-base v0.0.0-20261113210150-fd8dd3143f25
-	k8s.io/component-helpers v0.0.0-20261117083632-b593592ac8c1
+	k8s.io/api v0.39.0-alpha.0
+	k8s.io/apimachinery v0.39.0-alpha.0
+	k8s.io/apiserver v0.39.0-alpha.0
+	k8s.io/client-go v0.39.0-alpha.0
+	k8s.io/component-base v0.39.0-alpha.0
+	k8s.io/component-helpers v0.39.0-alpha.0
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/ktesting v0.0.0-20261113004029-269fd0a2d021
-	k8s.io/kubelet v0.0.0-20261113015519-0bf76e881de5
+	k8s.io/ktesting v0.39.0-alpha.0
+	k8s.io/kubelet v0.39.0-alpha.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/randfill v1.0.0
 	tags.cncf.io/container-device-interface/specs-go v1.1.1
