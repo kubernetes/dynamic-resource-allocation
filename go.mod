@@ -15,15 +15,15 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.etcd.io/etcd/client/pkg/v3 v3.7.3
 	google.golang.org/grpc v1.85.0
-	k8s.io/api v0.0.0
-	k8s.io/apimachinery v0.0.0
-	k8s.io/apiserver v0.0.0
-	k8s.io/client-go v0.0.0
-	k8s.io/component-base v0.0.0
-	k8s.io/component-helpers v0.0.0
+	k8s.io/api v0.0.0-20261205064148-6d51558cb9d7
+	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
+	k8s.io/apiserver v0.0.0-20261206025814-222b708e33a4
+	k8s.io/client-go v0.0.0-20261205065259-3919d1924fb0
+	k8s.io/component-base v0.0.0-20261205071130-367b67930192
+	k8s.io/component-helpers v0.0.0-20261206024803-d84877153357
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/ktesting v0.0.0
-	k8s.io/kubelet v0.0.0
+	k8s.io/ktesting v0.0.0-20261118074011-1ad3514cbd89
+	k8s.io/kubelet v0.0.0-20261205083709-076be1c47511
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/randfill v1.0.0
 	tags.cncf.io/container-device-interface/specs-go v1.1.1
@@ -80,15 +80,4 @@ require (
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
 
-replace (
-	k8s.io/api => ../api
-	k8s.io/apimachinery => ../apimachinery
-	k8s.io/apiserver => ../apiserver
-	k8s.io/client-go => ../client-go
-	k8s.io/component-base => ../component-base
-	k8s.io/component-helpers => ../component-helpers
-	k8s.io/kms => ../kms
-	k8s.io/ktesting => ../ktesting
-	k8s.io/kubelet => ../kubelet
-	k8s.io/streaming => ../streaming
-)
+replace k8s.io/ktesting => k8s.io/ktesting v0.0.0-20261117202554-b7616fe33451
