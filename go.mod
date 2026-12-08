@@ -15,15 +15,15 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.etcd.io/etcd/client/pkg/v3 v3.7.3
 	google.golang.org/grpc v1.85.0
-	k8s.io/api v0.0.0
-	k8s.io/apimachinery v0.0.0
-	k8s.io/apiserver v0.0.0
-	k8s.io/client-go v0.0.0
-	k8s.io/component-base v0.0.0
-	k8s.io/component-helpers v0.0.0
+	k8s.io/api v0.0.0-20261121003734-ebb493a65591
+	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
+	k8s.io/apiserver v0.0.0-20261208174617-0488b213f0d4
+	k8s.io/client-go v0.0.0-20261208171936-430cd6d6bea0
+	k8s.io/component-base v0.0.0-20261208173501-37b056e6f2e9
+	k8s.io/component-helpers v0.0.0-20261208173715-708d0fffb54e
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/ktesting v0.0.0
-	k8s.io/kubelet v0.0.0
+	k8s.io/ktesting v0.0.0-20261118074011-1ad3514cbd89
+	k8s.io/kubelet v0.0.0-20261208182405-607285c720dd
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/randfill v1.0.0
 	tags.cncf.io/container-device-interface/specs-go v1.1.1
@@ -78,17 +78,4 @@ require (
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
-)
-
-replace (
-	k8s.io/api => ../api
-	k8s.io/apimachinery => ../apimachinery
-	k8s.io/apiserver => ../apiserver
-	k8s.io/client-go => ../client-go
-	k8s.io/component-base => ../component-base
-	k8s.io/component-helpers => ../component-helpers
-	k8s.io/kms => ../kms
-	k8s.io/ktesting => ../ktesting
-	k8s.io/kubelet => ../kubelet
-	k8s.io/streaming => ../streaming
 )
